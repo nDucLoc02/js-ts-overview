@@ -1,8 +1,4 @@
-A personal learning repository for reviewing and strengthening JavaScript, TypeScript, and Playwright skills.
+JavaScript, TypeScript & Playwright Overview
+A personal knowledge base for revising and strengthening JavaScript, TypeScript, and Playwright skills.
 
-Goals
-Refresh JavaScript fundamentals and advanced concepts.
-Understand TypeScript syntax, types, and best practices.
-Practice Playwright for end-to-end test automation.
-Collect useful code snippets, examples, and common interview questions.
-Build a solid foundation for Automation Testing with Playwright.
+This repository contains learning notes, practical examples, coding exercises, and interview preparation materials for Automation Testing.
